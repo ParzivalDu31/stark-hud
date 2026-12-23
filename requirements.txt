@@ -1,0 +1,9 @@
+# Versions testees (macOS, Python 3.11). MediaPipe exige Python 3.9 a 3.12.
+opencv-python==5.1.0.95
+mediapipe==1.2.3
+numpy==2.4.6
+psutil==7.2.2
+PyAutoGUI==0.9.54
+pyobjc-framework-AVFoundation==13.0
+pyobjc-framework-Cocoa==13.0
+pyobjc-framework-Quartz==13.0
